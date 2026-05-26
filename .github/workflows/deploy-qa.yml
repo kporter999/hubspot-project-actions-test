@@ -1,0 +1,16 @@
+on:
+  push:
+    branches:
+      - "qa"
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: HubSpot Deploy (qa)
+        uses: HubSpot/hubspot-project-actions/project-upload@v1.1.0
+        with:
+          profile: "qa"
+          account_id: ${{ secrets.HUBSPOT_QA_ACCOUNT_ID }}
+          personal_access_key: ${{ secrets.HUBSPOT_QA_PERSONAL_ACCESS_KEY }}
