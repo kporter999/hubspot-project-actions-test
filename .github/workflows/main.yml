@@ -1,7 +1,7 @@
 on:
   push:
     branches:
-      - "master"
+      - "add-project-and-workflow"
 env:
   DEFAULT_ACCOUNT_ID: ${{ secrets.HUBSPOT_ACCOUNT_ID }}
   DEFAULT_PERSONAL_ACCESS_KEY: ${{ secrets.HUBSPOT_PERSONAL_ACCESS_KEY }}
